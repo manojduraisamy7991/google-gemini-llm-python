@@ -1,0 +1,74 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Pyright
+.pyright/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# SQLite
+*.db
+*.sqlite3
+
+# FastAPI
+*.pid
+
+# Coverage
+.coverage.*
+coverage.xml
+
+# Bytecode
+*.pyo
+*.pyd
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
